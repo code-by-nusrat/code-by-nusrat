@@ -2,7 +2,7 @@
 ![Banner](1.png)
 
 <h1 data-importer="text" align="center">Hi  👋. I'm Nusrat Jahan</h1>
-<h3 data-importer='text' align='center'>Fronted Developer . Crafting web Experiencing With React & Next.js</h3>
+<h3 data-importer='text' align='center'>Full Stack Developer . Crafting web Experiencing With React & Next.js</h3>
 
 
 <br clear="both">

@@ -124,26 +124,38 @@
 <img data-importer="snake" src="https://raw.githubusercontent.com/code-by-nusrat/code-by-nusrat/snake-output/snake.svg" alt="Snake animation" />
 
 ###
-<h3 data-improper='text' align='left'>Repository Stats & Streak:</h3>
+
+<h3 align="left">🐍 GitHub Contributions:</h3>
+
+<img
+  src="https://raw.githubusercontent.com/code-by-nusrat/code-by-nusrat/snake-output/snake.svg"
+  alt="GitHub Contribution Snake"
+/>
+
+<br/>
+
+<h3 align="left">📊 Repository Stats & Streak:</h3>
 
 <div align="left">
-
   <img
-    src="https://github-readme-stats.vercel.app/api?username=code-by-nusrat&show_icons=true&theme=dracula"
+    src="https://github-readme-stats.vercel.app/api?username=code-by-nusrat&show_icons=true&theme=dracula&hide_border=true"
     height="150"
-    alt="GitHub stats"
+    alt="GitHub Stats"
   />
 </div>
 
-###
-<h3 data-improper='text' align='left'>📚 Language Statistics:</h3>
-<div ata-improper='text' align='left'>
+<br/>
+
+<h3 align="left">📚 Language Statistics:</h3>
+
+<div align="left">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-by-nusrat&layout=compact&langs_count=5&theme=dracula"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-by-nusrat&layout=compact&langs_count=5&theme=dracula&hide_border=true"
     height="150"
-    alt="Top languages"
+    alt="Top Languages"
   />
 </div>
+
 
 
 

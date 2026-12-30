@@ -134,11 +134,12 @@
 
 <br/>
 
-<h3 align="left">📊 Repository Stats & Streak:</h3>
+
+<h3 align="left">📊 Repository Stats:</h3>
 
 <div align="left">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=code-by-nusrat&show_icons=true&theme=dracula&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api?username=code-by-nusrat&show_icons=true&theme=dracula"
     height="150"
     alt="GitHub Stats"
   />
@@ -150,11 +151,12 @@
 
 <div align="left">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-by-nusrat&layout=compact&langs_count=5&theme=dracula&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=code-by-nusrat&layout=compact&langs_count=5&theme=dracula"
     height="150"
     alt="Top Languages"
   />
 </div>
+
 
 
 
